@@ -1,6 +1,6 @@
 # hub.twonum: My link hub (link-in-bio) tool
 [![try it on | hub.twonum.org](https://img.shields.io/badge/try_it_on-hub.twonum.org-%23222)](https://hub.twonum.org)
-![license | APGLv3](https://img.shields.io/badge/license-AGPLv3-blue)G
+![license | APGLv3](https://img.shields.io/badge/license-AGPLv3-blue)
 
 This serves as the central link hub (a.k.a. "link-in-bio tool") similar to Linktree.
 
