@@ -19,14 +19,30 @@
     <a href="/">Return to hub.twonum</a>
   </header>
   <main>
-    <blockquote cite="https://www.twonum.org/http/1.1/404/not-found/">
-      <p>After searching everywhere, the adventurers concluded, "This page does not exist."</p>
-      <p>&mdash;<cite>twonum.org</cite></p>
-    </blockquote>
+<pre>
+    ~~~~~~~~~~~~~~~~~~~~~~~~
+    -&gt;  GRAND EXPEDITION LOG
+        ENTRY 937,404
+
+     ~~~
+
+  The search for the page indicates that the page, in fact, got
+lost.
+
+  Nobody took note of why or how it happened. The only thing we
+know is that it's not there.
+
+  Looks like there's a note from Cadence. It reads...
+
+  "Yeah, I don't know much. Sorry!"
+
+  I still have to decipher what Cadence is conveying.
+
+                                                        ~~~</pre>
   </main>
   <footer>
     <h2>About</h2>
-    © twonum. <a href="https://github.com/twonfi/hub.twonum.org">Free and open-source</a>
+    © 2025&ndash;<?= date('Y') ?> Cadence (twonum.org). <a href="https://alcremie.twonum.org/twonum/hub.twonum.org">AGPLv3</a>
   </footer>
 </body>
 </html>

@@ -101,3 +101,8 @@ dialog {
   border: 3px #333 solid;
   border-radius: 10px;
 }
+
+ul, ol, pre {
+  text-align: left;
+}
+

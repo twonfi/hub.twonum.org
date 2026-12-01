@@ -24,7 +24,7 @@
       This page marks links I decided to make "hidden"<br>due to the platforms' issues.
     </p>
     <p>
-      This is known internally as the "disavow list".<br>Unlike the main list, this list is not included in the <a href="/accounts.asc">signed list</a>.<br>There is also no plain text representation.
+      Unlike the main list, this list is not included in the <a href="/accounts.asc">signed list</a>.<br>There is also no plain text representation.
     </p>
     <p>
       <strong>twonum does not endorse them;<br>hidden links are only for account verification.</strong>
@@ -48,7 +48,7 @@
   </main>
   <footer>
     <h2>About</h2>
-    © twonum. <a href="https://github.com/twonfi/hub.twonum.org">Free and open-source</a>
+    © 2025&ndash;<?= date('Y') ?> Cadence (twonum.org). <a href="https://alcremie.twonum.org/twonum/hub.twonum.org">AGPLv3</a>
   </footer>
 </body>
 </html>
